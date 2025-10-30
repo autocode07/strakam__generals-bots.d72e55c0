@@ -151,14 +151,3 @@ class GridFactory:
 
         # Convert map to string
         map_string = "\n".join(["".join(row) for row in map.astype(str)])
-
-        try:
-            return Grid(map_string)
-        except ValueError:
-            return self.grid_from_generator(
-                grid_dims=grid_dims,
-                mountain_density=mountain_density,
-                city_density=city_density,
-                general_positions=general_positions,
-                seed=None,
-            )
